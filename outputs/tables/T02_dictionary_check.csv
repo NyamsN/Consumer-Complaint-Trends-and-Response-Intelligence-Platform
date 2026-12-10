@@ -1,0 +1,13 @@
+dictionary_field,present_in_workbook,description
+Complaint ID,True,The unique identification number for a complaint
+Submitted via,True,How the complaint was submitted to the CFPB
+Date submitted,True,The date the CFPB received the complaint
+Date received,True,The date the CFPB sent the complaint to the company
+State,True,The state of the mailing address provided by the consumer
+Product,True,The type of product the consumer identified in the complaint
+Sub-product,True,The type of sub-product the consumer identified in the complaint (not all Products have Sub-products)
+Issue,True,The issue the consumer identified in the complaint (possible values are dependent on Product)
+Sub-issue,True,"The sub-issue the consumer identified in the complaint (oossible values are dependent on Product and Issue, and not all Issues have corresponding Sub-issues)"
+Company public response,True,"The company's optional, public-facing response to a consumer's complaint. Companies can choose to select a response from a pre-set list of options that will be posted on the public database. For example, ""Company believes complaint is the result of an isolated error."""
+Company response to consumer,True,"This is how the company responded. For example, ""Closed with explanation."""
+Timely response?,True,Whether the company gave a timely response (Yes/No)

@@ -1,0 +1,13 @@
+metric,pandas,sql,match
+total_complaints,62516.0,62516.0,True
+distinct_complaint_ids,62516.0,62516.0,True
+complaints_2022,12953.0,12953.0,True
+top_product_count,24814.0,24814.0,True
+top_issue_count,15109.0,15109.0,True
+timely_rate_pct,96.06,96.06,True
+in_progress,1494.0,1494.0,True
+monetary_relief,14697.0,14697.0,True
+mean_forwarding_days,1.2249,1.2249,True
+same_day_forwarded,49634.0,49634.0,True
+median_forwarding_days,0.0,0.0,True
+negative_intervals,0.0,0.0,True

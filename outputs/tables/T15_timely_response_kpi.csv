@@ -1,0 +1,8 @@
+measure,value
+Timely = Yes,58619
+Timely = No,2403
+Valid denominator (Yes + No),61022
+Excluded: blank (all In progress),1494
+Timely-response rate (%),96.06
+95% Wilson CI (%),95.90 to 96.21
+Rate if blanks were wrongly counted as No (%) - NOT used,93.77

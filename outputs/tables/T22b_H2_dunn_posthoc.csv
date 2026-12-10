@@ -1,0 +1,10 @@
+product,Checking/savings,Credit reporting,Credit/prepaid card,Debt collection,Money transfer,Mortgage,Payday/personal loan,Student loan,Vehicle loan/lease
+Checking/savings,1.0,0.0,0.0,0.0,0.0,0.0,0.129,0.8681,0.0061
+Credit reporting,0.0,1.0,0.0,0.0,0.0001,0.0,0.0,0.0009,0.0
+Credit/prepaid card,0.0,0.0,1.0,0.8681,0.0,0.0,0.0,0.105,0.913
+Debt collection,0.0,0.0,0.8681,1.0,0.0004,0.0,0.0,0.0695,0.6494
+Money transfer,0.0,0.0001,0.0,0.0004,1.0,0.0,0.0,0.0078,0.0004
+Mortgage,0.0,0.0,0.0,0.0,0.0,1.0,0.913,0.913,0.0
+Payday/personal loan,0.129,0.0,0.0,0.0,0.0,0.913,1.0,0.913,0.0007
+Student loan,0.8681,0.0009,0.105,0.0695,0.0078,0.913,0.913,1.0,0.2113
+Vehicle loan/lease,0.0061,0.0,0.913,0.6494,0.0004,0.0,0.0007,0.2113,1.0

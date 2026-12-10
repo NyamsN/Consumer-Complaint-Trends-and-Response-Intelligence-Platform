@@ -1,0 +1,5 @@
+# Large regenerated file (the parquet copy is kept)
+data/processed/complaints_clean.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

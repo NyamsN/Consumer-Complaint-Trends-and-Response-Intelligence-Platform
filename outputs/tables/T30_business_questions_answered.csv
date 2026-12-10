@@ -1,0 +1,14 @@
+no,question,answer,status
+1,How have complaint volumes changed 2017-2023?,"Per-day rate rose from 22.0 (2017) to 35.5 (2022), +61%; 2023 to 28 Aug is 38.0/day (+11.3% vs same period 2022). Trend +12.8%/yr (H1).",Answered
+2,Which products have the highest volumes?,"Checking/savings 39.7%, credit/prepaid card 25.9%, credit reporting 12.3%; top 3 = 77.9%.",Answered
+3,Most frequently reported issues?,"'Managing an account' (24.2%), then 'Incorrect information on your report' and 'Problem with a purchase shown on your statement'.",Answered
+4,How do issues differ across products?,Issues are product-specific by design; concentration varies (table T13). Account management dominates checking/savings; purchase disputes dominate cards.,Answered (descriptive)
+5,Time between CFPB receipt and forwarding?,"Mean 1.22 days, median 0; 79.4% same day; 435 over 30 days. Channel, especially referrals, drives delay more than product (H2).",Answered
+6,Most frequent company response categories?,"Closed with explanation 65.7%, monetary relief 23.5%, non-monetary relief 8.4%.",Answered
+7,Percentage with a recorded timely response?,"96.06% of 61,022 valid records; 1,494 in progress excluded.",Answered
+8,Have patterns and responses changed over time?,"Yes, partly: product mix shifted from mortgage (23% to 4%) toward checking/savings, credit reporting and money transfer; the closed-response mix barely moved (V = 0.05); timely rate fell to 89.0% in 2021 and has not fully recovered (H4).",Answered
+9,Can history support forecasting?,"Partly: strong trend (STL 0.81), weak seasonality (0.10), structural breaks (late-2018 dip, Jul 2023 spike). Benchmarks in table T27 for the ML track.",Partly answered
+10,Dashboard / AI assistant access?,Outside the Data Science scope; shared KPI definitions and kpi_summary.json supplied to the Analytics and GenAI tracks.,Supported via integration
+-,"Why complaints happened, or whether they were resolved satisfactorily","Not answerable: no narratives, no resolution outcome or consumer satisfaction field, no company response dates.",Cannot be answered
+-,Company response time,Not answerable: only the CFPB forwarding date exists; no company response date.,Cannot be answered
+-,Complaint rates per customer or per account,Not answerable: no customer or account base (denominator).,Cannot be answered

@@ -1,0 +1,21 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Product: Credit reporting,0.9028,0.8186,0.9956,0.0406
+Product: Credit/prepaid card,0.9772,0.9166,1.0418,0.4809
+Product: Debt collection,1.5441,1.3661,1.7453,0.0
+Product: Money transfer,1.2312,1.0911,1.3893,0.0007
+Product: Mortgage,1.0204,0.9401,1.1075,0.6294
+Product: Payday/personal loan,1.5185,1.121,2.0569,0.007
+Product: Student loan,3.2885,1.557,6.9454,0.0018
+Product: Vehicle loan/lease,1.087,0.8432,1.4013,0.5196
+Channel: Email,12.078,0.7548,193.2797,0.0782
+Channel: Fax,1.4924,1.0188,2.1863,0.0398
+Channel: Phone,3.0611,2.8211,3.3215,0.0
+Channel: Postal mail,1.8216,1.5532,2.1364,0.0
+Channel: Referral,34.6385,32.6059,36.7978,0.0
+Channel: Web Referral,18.4573,12.139,28.0643,0.0
+Year: 2018,1.2107,1.0924,1.3417,0.0003
+Year: 2019,0.9107,0.8182,1.0137,0.0871
+Year: 2020,0.9359,0.8442,1.0376,0.2084
+Year: 2021,1.1045,1.0003,1.2196,0.0493
+Year: 2022,0.7334,0.6629,0.8116,0.0
+Year: 2023,0.6116,0.5444,0.6872,0.0

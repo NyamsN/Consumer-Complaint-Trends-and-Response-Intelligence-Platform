@@ -1,0 +1,13 @@
+column,dtype_as_loaded,non_null,missing,missing_pct,unique_values,example
+Complaint ID,int64,62516,0,0.0,62516,4848023
+Submitted via,str,62516,0,0.0,7,Referral
+Date submitted,datetime64[us],62516,0,0.0,2308,2021-10-24 00:00:00
+Date received,datetime64[us],62516,0,0.0,2305,2021-10-27 00:00:00
+State,str,62516,0,0.0,51,NY
+Product,str,62516,0,0.0,9,Mortgage
+Sub-product,str,62509,7,0.01,46,Conventional home mortgage
+Issue,str,62516,0,0.0,76,Applying for a mortgage or refinancing an existing mortgage
+Sub-issue,str,51658,10858,17.37,158,Account information incorrect
+Company public response,str,60341,2175,3.48,6,Company has responded to the consumer and the CFPB and chooses not to provide a public response
+Company response to consumer,str,62516,0,0.0,5,Closed with explanation
+Timely response?,str,61022,1494,2.39,2,Yes

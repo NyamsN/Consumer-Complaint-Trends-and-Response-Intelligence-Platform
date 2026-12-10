@@ -1,0 +1,5 @@
+column,missing,missing_pct,meaning_and_treatment
+Sub-product,7,0.01,"Seven records, all Checking or savings account complaints whose Issue is a credit-report issue. Labelled 'Not recorded'."
+Sub-issue,10858,17.37,"Structural: some Issues have no sub-issues (data dictionary). 100% missing for Money transfer, 96% for Mortgage. Labelled 'No sub-issue (not applicable)', not imputed."
+Company public response,2175,3.48,Optional field; companies may not select a public response. Labelled 'No public response recorded'.
+Timely response?,1494,2.39,"All 1,494 blanks are complaints marked In progress. Labelled 'Pending (in progress)' and excluded from timely-rate denominators."

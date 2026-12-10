@@ -1,0 +1,10 @@
+test,method,statistic,p_value,effect_size
+Response mix x year (2017-2023),χ² independence,χ²(12) = 294.4,6.87836990299726e-56,Cramér's V = 0.049
+Timely response x year (2017-2023),χ² independence,"χ²(6) = 2,662.5",0.0,Cramér's V = 0.209
+Response mix x year (2017-2022),χ² independence,χ²(10) = 226.5,4.672652801144187e-43,Cramér's V = 0.046
+Timely response x year (2017-2022),χ² independence,"χ²(5) = 2,747.4",0.0,Cramér's V = 0.227
+Product mix x year (2017-2023),χ² independence,"χ²(42) = 2,895.7",0.0,Cramér's V = 0.088
+"Monetary relief trend (unadjusted, 2017-2023)","Logistic regression, year as linear term",OR/year = 0.985 (0.975-0.994),0.002087588843926565,-1.5% odds per year
+"Monetary relief trend (adjusted for product + channel, 2017-2023)","Logistic regression, year as linear term",OR/year = 0.971 (0.960-0.981),4.3058052073265125e-08,-2.9% odds per year
+"Monetary relief trend (adjusted, 2017-2022)","Logistic regression, year as linear term",OR/year = 0.992 (0.979-1.004),0.18959343371306792,-0.8% odds per year
+"Untimely odds 2021 vs 2019, adjusted for product",Logistic regression,OR = 117.6 (55.9-247.3),3.3627070698952456e-36,large

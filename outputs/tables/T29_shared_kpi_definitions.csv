@@ -1,0 +1,12 @@
+kpi,definition,value
+Total complaints,Count of unique Complaint ID,"62,516"
+Annual complaint volume,"Count by year of Date submitted (CFPB receipt); partial years 2017, 2023 compared per day","2017: 5,394; 2018: 7,872; 2019: 7,075; 2020: 8,942; 2021: 11,149; 2022: 12,953; 2023: 9,131"
+Monthly complaint volume,Count by calendar month of Date submitted; Aug 2023 partial,mean 824/month (complete months)
+Complaints by product (% of total),Count and share by Product,Checking or savings account: 39.7%
+Top issue,Most frequent Issue,"Managing an account: 15,109 (24.2%)"
+Company response distribution,Share of each Company response to consumer value (all records),Closed with explanation: 65.7%; Closed with monetary relief: 23.5%; Closed with non-monetary relief: 8.4%; In progress: 2.4%; Closed: 0.0%
+Timely-response rate,Yes / (Yes + No); blanks (In progress) excluded and reported separately,"96.06% (58,619/61,022); excluded 1,494"
+In-progress complaints,Company response to consumer = 'In progress',"1,494"
+CFPB forwarding interval,"Date received - Date submitted, days (NOT company response time)","mean 1.22, median 0, 79.4% same day"
+Monetary-relief rate,Closed with monetary relief / closed complaints (In progress excluded),24.1%
+YoY change,Change in per-day complaint rate vs prior year,2018: -2.0%; 2019: -10.1%; 2020: +26.0%; 2021: +25.0%; 2022: +16.2%; 2023: +7.2%

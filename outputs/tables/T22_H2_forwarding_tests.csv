@@ -1,0 +1,5 @@
+test,method,statistic,p_value,effect_size
+Forwarding days across 9 products,Kruskal-Wallis,"H(8) = 1,527.4",0.0,ε² = 0.024
+Same-day forwarding x product,χ² independence,"χ²(8) = 1,675.1",0.0,Cramér's V = 0.164
+"Product effect, adjusted for channel + year",Logistic LR test,LR χ²(8) = 83.3,1.0461582516097411e-14,pseudo-R² full model = 0.331
+"Channel effect, adjusted for product + year",Logistic LR test,"LR χ²(6) = 17,516.3",0.0,OR Referral vs Web = 34.6

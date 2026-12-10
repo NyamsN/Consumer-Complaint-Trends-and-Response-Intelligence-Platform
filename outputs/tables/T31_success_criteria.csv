@@ -1,0 +1,8 @@
+criterion,evidence,status
+All ten data-preparation requirements covered,"Sections 2-4, Tables T01-T06",Met
+At least three research questions / hypotheses,"Four (H1-H4), methods matched to data, effect sizes, Holm",Met
+Statistical tests only where assumptions hold,Rank tests for skewed intervals; sparse χ² cells merged; NB for overdispersion,Met
+At least three supported findings,Five key findings (report),Met
+Key figures reconcile with independent SQL,12/12 match,Met
+Original dataset preserved,Asserted unchanged after run,Met
+Notebook reproduces end to end,Restart & Run All; seed 42,Met

@@ -1,0 +1,5 @@
+scenario,records,H2_epsilon2,H3_cramers_v,H4_cramers_v_2017_22,timely_pct,monetary_relief_pct,mean_forwarding_days
+Baseline (all records),62516,0.0243,0.211,0.046,96.06,24.09,1.22
+Drop near-duplicate extras,61022,0.0234,0.21,0.046,96.09,24.41,1.24
+Drop Jul+Aug 2023,60050,0.0251,0.212,0.046,96.0,24.09,1.25
+Web submissions only,45423,0.0039,0.222,0.055,95.66,22.68,0.68

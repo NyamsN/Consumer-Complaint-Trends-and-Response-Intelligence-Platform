@@ -1,0 +1,17 @@
+check,result,decision
+Rows / columns,"62,516 / 12","Matches brief (62,516 x 12)"
+Complaint ID unique,True,Valid primary key
+Complaint ID missing,0,
+Fully duplicated rows,0,
+Rows identical except Complaint ID,"2,784 rows in 1,290 groups (1,494 'extra')",Kept: separate IDs; plausible separate complaints with common attributes; robustness check in Section 7
+Date submitted range,01 May 2017 to 28 Aug 2023,Matches brief
+Date received range,01 May 2017 to 28 Aug 2023,
+Unparseable / missing dates,0,
+Date received before Date submitted,0,No negative forwarding intervals
+Forwarding interval = 0 days,"49,634 (79.4%)",Most complaints forwarded same day
+Forwarding interval > 30 days,435,Long tail kept; flagged
+Maximum forwarding interval,275 days,Plausible (e.g. referrals); kept and flagged
+Leading/trailing whitespace values,0,None to fix
+Case-only category variants,0,None to fix
+State codes,51 (50 states + DC),All valid two-letter codes
+Timely response? blank,"1,494",All are 'In progress' (cross-tab below)

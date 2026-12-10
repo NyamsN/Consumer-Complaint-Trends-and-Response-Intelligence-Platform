@@ -1,0 +1,72 @@
+{
+  "dataset": "CFPB consumer complaints about Bank of America, 1 May 2017 - 28 Aug 2023",
+  "records": 62516,
+  "period_start": "2017-05-01",
+  "period_end": "2023-08-28",
+  "annual_volume": {
+    "2017": 5394,
+    "2018": 7872,
+    "2019": 7075,
+    "2020": 8942,
+    "2021": 11149,
+    "2022": 12953,
+    "2023": 9131
+  },
+  "annual_per_day": {
+    "2017": 22.02,
+    "2018": 21.57,
+    "2019": 19.38,
+    "2020": 24.43,
+    "2021": 30.55,
+    "2022": 35.49,
+    "2023": 38.05
+  },
+  "product_counts": {
+    "Checking or savings account": 24814,
+    "Credit card or prepaid card": 16197,
+    "Credit reporting, credit repair services, or other personal consumer reports": 7710,
+    "Mortgage": 6601,
+    "Money transfer, virtual currency, or money service": 3453,
+    "Debt collection": 2736,
+    "Vehicle loan or lease": 633,
+    "Payday loan, title loan, or personal loan": 333,
+    "Student loan": 39
+  },
+  "top10_issues": {
+    "Managing an account": 15109,
+    "Incorrect information on your report": 4931,
+    "Problem with a purchase shown on your statement": 4415,
+    "Closing an account": 2953,
+    "Trouble during payment process": 2827,
+    "Opening an account": 2725,
+    "Problem with a lender or other company charging your account": 2493,
+    "Fraud or scam": 1987,
+    "Struggling to pay mortgage": 1904,
+    "Problem with a credit reporting company's investigation into an existing problem": 1876
+  },
+  "company_response_counts": {
+    "Closed with explanation": 41044,
+    "Closed with monetary relief": 14697,
+    "Closed with non-monetary relief": 5273,
+    "In progress": 1494,
+    "Closed": 8
+  },
+  "timely": {
+    "yes": 58619,
+    "no": 2403,
+    "excluded_in_progress": 1494,
+    "rate_pct": 96.06
+  },
+  "forwarding_days": {
+    "mean": 1.22,
+    "median": 0.0,
+    "same_day_pct": 79.39,
+    "max": 275
+  },
+  "monetary_relief_rate_closed_pct": 24.08,
+  "notes": [
+    "Forwarding interval is CFPB processing time, not company response time.",
+    "Blank timely values are In progress and excluded from the timely rate.",
+    "Complaints are consumer reports, not proof of misconduct."
+  ]
+}

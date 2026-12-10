@@ -1,0 +1,11 @@
+group,complaints,mean_days,median_days,p75,p90,p99,max,same_day_pct,over_30d_pct
+All complaints,62516.0,1.22,0.0,0.0,2.0,25.0,275.0,79.39,0.7
+Student loan,39.0,2.13,0.0,1.5,5.2,22.24,23.0,66.67,0.0
+Mortgage,6601.0,1.86,0.0,1.0,3.0,35.0,179.0,71.87,1.41
+"Payday loan, title loan, or personal loan",333.0,1.68,0.0,1.0,5.0,23.68,26.0,69.67,0.0
+Debt collection,2736.0,1.64,0.0,0.0,3.0,28.0,275.0,84.36,0.77
+Vehicle loan or lease,633.0,1.44,0.0,0.0,2.0,35.04,49.0,80.41,1.42
+Checking or savings account,24814.0,1.23,0.0,1.0,3.0,23.0,130.0,74.15,0.63
+Credit card or prepaid card,16197.0,1.13,0.0,0.0,1.0,24.0,181.0,82.04,0.65
+"Money transfer, virtual currency, or money service",3453.0,1.06,0.0,0.0,1.0,25.48,79.0,88.13,0.75
+"Credit reporting, credit repair services, or other personal consumer reports",7710.0,0.74,0.0,0.0,0.0,20.0,63.0,91.88,0.32

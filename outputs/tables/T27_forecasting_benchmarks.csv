@@ -1,0 +1,5 @@
+benchmark,MAE,RMSE,WAPE_pct
+Naive (last month repeated),151.8,234.5,12.7
+Seasonal naive (same month last year),233.2,292.0,19.6
+Mean of last 12 months,230.2,293.6,19.3
+Drift (last 12m mean + trend),180.5,253.1,15.1

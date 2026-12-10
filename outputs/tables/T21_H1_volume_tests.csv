@@ -1,0 +1,7 @@
+test,method,statistic,p_value,effect_size
+Annual counts vs days observed,χ² goodness-of-fit,"χ²(6) = 3,719",0.0,Cohen's w = 0.24
+Per-day rate 2022 vs 2017,Rate ratio,35.5 vs 22.0 per day,,RR = 1.61
+Monthly trend (May 2017 - Jul 2023),"Negative binomial GLM, month effects, HAC SE",IRR/year = 1.128 (95% CI 1.091-1.165),7.90160036949352e-13,+12.8% per year
+Monthly trend (non-parametric),Mann-Kendall (Kendall τ on per-day rate),τ = 0.586,1.0585681787771309e-13,τ = 0.59
+Seasonality (month-of-year),Wald test on 11 month terms in NB model,χ²(11) = 5.0,0.9305764902342577,see coefficients
+Overdispersion check,Pearson χ²/df of Poisson fit,24.1,,NB used because > 1

@@ -1,0 +1,4 @@
+month,complaints,first_day,last_day,treatment
+2017-05,744,01 May,31 May,"First month; complete calendar coverage, kept"
+2023-07,1749,01 Jul,31 Jul,"Unusual spike (10-15 Jul); kept, flagged, robustness check"
+2023-08,717,01 Aug,28 Aug,"Partial month (ends 28 Aug, thin last week); excluded from monthly trend tests"

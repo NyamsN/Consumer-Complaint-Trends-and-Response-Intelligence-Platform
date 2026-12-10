@@ -1,0 +1,15 @@
+# Video presentation script (about 8 minutes)
+
+Screen-share the report PDF or the notebook HTML.
+
+**1. Intro (0:00–0:40).** "Hi, I'm Nelson Nyamweya, Data Science track, Week 4. Our team is building a consumer complaint intelligence platform using 62,516 CFPB complaints about Bank of America from May 2017 to August 2023. My job was the statistical investigation: how have complaint volumes, products, issues, forwarding times and company responses changed, and which of those patterns really hold up?"
+
+**2. Data quality (0:40–2:00).** Section 2. "The data is clean on the surface: unique IDs, valid dates, no spelling variants. The risks are about interpretation. First, 2017 and 2023 are partial years, so I compare complaints per day. Second, 1,494 complaints are still in progress, all from 2023, and their timely-response field is blank. Counting those as 'No' would drop the timely rate from 96.1% to 93.8%, so I exclude them, as the brief says. Third, the gap between the two dates is the CFPB's forwarding time, not the bank's response time."
+
+**3. EDA (2:00–3:40).** Figures 1–6. "Complaints rose from 22 a day in 2017 to 35 in 2022 and 38 in 2023. Checking and savings accounts and credit cards make up two thirds of complaints, and 'managing an account' alone is a quarter. Two thirds of complaints are closed with explanation and 23.5% with monetary relief. Almost 80% reach the bank the same day the CFPB gets them."
+
+**4. Hypotheses (3:40–6:00).** Tables 9–13, Figures 8–9. "I tested four hypotheses, with effect sizes, because with 62,000 records everything is significant. H1: volumes differ and rise about 13% a year, with no real seasonality. H2: forwarding time differs by product, but the effect is tiny; the real driver is the channel. Referrals from other agencies have 35 times the odds of a delay. H3: responses depend on product and issue. A third of checking complaints get monetary relief, but only 4% of credit-reporting complaints, which makes sense: fees and disputed charges can be refunded. H4: the response mix barely changed over time, but timeliness did. Untimely responses were under 1% until 2020, then hit 19% in the third quarter of 2021."
+
+**5. Robustness and forecasting (6:00–7:00).** "Every result holds without the near-duplicate rows and without July and August 2023. For the ML track, the series has a strong trend and weak seasonality, and repeating last month already gives a 12.7% error, so that's the benchmark to beat."
+
+**6. Limitations, recommendations, integration (7:00–8:00).** "Complaints are reports, not proof of misconduct, and we have no customer base, so rising volume isn't necessarily worse service. My recommendations: prioritise checking-account management and card disputes; monitor timeliness monthly with an alert; report per-day and year-to-date figures; and keep CFPB forwarding time separate from bank performance. I shared the KPI definitions and a validated JSON of key figures with the dashboard and AI-assistant tracks so we all report the same numbers. Thank you."

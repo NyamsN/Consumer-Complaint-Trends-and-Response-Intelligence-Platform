@@ -1,0 +1,6 @@
+measure,value
+Trend strength (STL),0.81
+Seasonal strength (STL),0.1
+Autocorrelation lag 1,0.87
+Autocorrelation lag 12,0.69
+Complete months available,75.0

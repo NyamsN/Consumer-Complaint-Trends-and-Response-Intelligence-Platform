@@ -1,0 +1,14 @@
+new_field,rule,records_affected
+sub_product_clean,Sub-product blanks (7) -> 'Not recorded',7
+sub_issue_clean,"Sub-issue blanks -> 'No sub-issue (not applicable)' (structural, per dictionary)",10858
+public_response_clean,Public response blanks -> 'No public response recorded',2175
+timely_clean / timely_valid,"Blank timely -> 'Pending (in progress)'; excluded from timely denominator, never 'No'",1494
+product_short,Short display label for the nine products (charts only),0
+"year, month, quarter, year_month, year_quarter",Calendar fields from Date submitted (CFPB receipt date),0
+forwarding_days,"Date received - Date submitted, in days (CFPB forwarding interval, NOT company response time)",0
+"forwarded_same_day, forwarding_band",Same-day flag and interval bands,0
+forwarding_long_flag,Interval > 30 days (flag only; the 99th percentile is 25 days),435
+"is_closed, monetary_relief, any_relief",Response indicators; NaN for In progress so open complaints are not counted as 'no relief',1494
+near_duplicate_flag,Rows identical except Complaint ID (kept),2784
+"partial_month_flag, spike_month_flag",Aug 2023 partial month; Jul 2023 spike,2466
+(none),"Category standardisation: no whitespace or case variants found, so no recoding was needed",0

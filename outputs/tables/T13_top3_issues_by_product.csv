@@ -1,0 +1,28 @@
+Product,Issue,complaints,share_within_product_pct,rank
+Checking or savings account,Managing an account,15109,60.9,1
+Checking or savings account,Closing an account,2953,11.9,2
+Checking or savings account,Opening an account,2725,11.0,3
+Credit card or prepaid card,Problem with a purchase shown on your statement,4415,27.3,1
+Credit card or prepaid card,Getting a credit card,1867,11.5,2
+Credit card or prepaid card,"Other features, terms, or problems",1633,10.1,3
+"Credit reporting, credit repair services, or other personal consumer reports",Incorrect information on your report,4145,53.8,1
+"Credit reporting, credit repair services, or other personal consumer reports",Problem with a credit reporting company's investigation into an existing problem,1641,21.3,2
+"Credit reporting, credit repair services, or other personal consumer reports",Improper use of your report,1517,19.7,3
+Mortgage,Trouble during payment process,2827,42.8,1
+Mortgage,Struggling to pay mortgage,1904,28.8,2
+Mortgage,Applying for a mortgage or refinancing an existing mortgage,1017,15.4,3
+"Money transfer, virtual currency, or money service",Fraud or scam,1951,56.5,1
+"Money transfer, virtual currency, or money service",Other transaction problem,571,16.5,2
+"Money transfer, virtual currency, or money service",Money was not available when promised,260,7.5,3
+Debt collection,Attempts to collect debt not owed,1351,49.4,1
+Debt collection,Written notification about debt,487,17.8,2
+Debt collection,Took or threatened to take negative or legal action,380,13.9,3
+Vehicle loan or lease,Managing the loan or lease,222,35.1,1
+Vehicle loan or lease,Getting a loan or lease,180,28.4,2
+Vehicle loan or lease,Problems at the end of the loan or lease,111,17.5,3
+"Payday loan, title loan, or personal loan",Getting a line of credit,71,21.3,1
+"Payday loan, title loan, or personal loan",Problem with the payoff process at the end of the loan,46,13.8,2
+"Payday loan, title loan, or personal loan",Charged fees or interest you didn't expect,44,13.2,3
+Student loan,Dealing with your lender or servicer,20,51.3,1
+Student loan,Struggling to repay your loan,9,23.1,2
+Student loan,Incorrect information on your report,5,12.8,3

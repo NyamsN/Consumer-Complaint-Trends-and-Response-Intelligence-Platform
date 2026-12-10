@@ -1,0 +1,5 @@
+id,alternative_hypothesis,p_raw,effect_size,p_holm,decision,practical_size
+H1,Complaint rate per day differs across years,0.0,Cohen's w = 0.24; trend +12.8%/yr,0.0,Reject H0,Medium (per-day rate 61% higher in 2022 than 2017)
+H2,Forwarding interval differs across products,0.0,ε² = 0.024; same-day V = 0.164,0.0,Reject H0,Small; channel matters far more than product
+H3,Response category associated with product,0.0,Cramér's V = 0.211,0.0,Reject H0,Small-to-moderate (monetary relief 4% to 33% by product)
+H4,Response mix changed over time (2017-2022),4.672652801144187e-43,Cramér's V = 0.046; timely x year Cramér's V = 0.227,4.672652801144187e-43,Reject H0,"Negligible for response mix (V = 0.05); moderate for timeliness (V = 0.23, 2021 dip)"
